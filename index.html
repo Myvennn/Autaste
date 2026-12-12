@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autaste - Authentic Taste</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <a href="#hero" class="logo">
+                <img src="assets/logo.png" alt="Autaste Logo" class="logo-img">
+                <span class="logo-text">Autaste</span>
+            </a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <nav class="nav">
+                <a href="#hero" class="nav-link">Beranda</a>
+                <a href="#sejarah" class="nav-link">Sejarah</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#keunggulan" class="nav-link">Keunggulan</a>
+                <a href="#testimoni" class="nav-link">Testimoni</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="https://wa.me/6281234567890?text=Halo%20Autaste%2C%20saya%20ingin%20pesan" class="nav-cta" target="_blank" rel="noopener noreferrer">Pesan Sekarang</a>
+            </nav>
+            <label for="menu-toggle" class="hamburger"></label>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <p class="hero-tagline">Selamat Datang di</p>
+            <h1 class="hero-title">Autaste</h1>
+            <p class="hero-subtitle">Authentic Taste &mdash; Rasa Autentik yang Menggugah Selera</p>
+            <p class="hero-desc">Nikmati pengalaman kuliner terbaik dengan bahan pilihan berkualitas tinggi, diracik dengan penuh cinta oleh koki berpengalaman kami.</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/6281234567890?text=Halo%20Autaste%2C%20saya%20ingin%20pesan" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Pesan via WhatsApp</a>
+                <a href="#menu" class="btn btn-secondary">Lihat Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sejarah" class="section bg-cream">
+        <div class="container">
+            <div class="sejarah-grid">
+                <div>
+                    <p class="section-label">Tentang Kami</p>
+                    <h2 class="section-title">Sejarah Singkat Autaste</h2>
+                    <p class="sejarah-paragraph">
+                        Autaste lahir dari kecintaan mendalam terhadap kuliner autentik Indonesia. Didirikan pada tahun 2020, kami bermula dari dapur kecil dengan mimpi besar &mdash; menghadirkan rasa otentik yang tak hanya lezat di lidah, tetapi juga menyentuh hati.
+                    </p>
+                    <p class="sejarah-paragraph">
+                        Nama "Autaste" merupakan singkatan dari <strong>"Authentic Taste"</strong>, filosofi kami: menyajikan makanan dengan bahan pilihan terbaik, tanpa pengawet buatan, diolah tradisional dengan sentuhan modern.
+                    </p>
+                    <p class="sejarah-paragraph">
+                        Dari satu cabang kecil, kini Autaste telah dipercaya oleh ribuan pelanggan setia yang menantikan kelezatan hidangan kami setiap harinya.
+                    </p>
+                </div>
+                <div class="sejarah-image">
+                    <img src="assets/OIP (3).webp" alt="Dapur Pertama Autaste">
+                    <p class="sejarah-image-caption">Dapur Pertama Autaste</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section">
+        <div class="container">
+            <p class="section-label center">Apa yang Kami Tawarkan</p>
+            <h2 class="section-title center">Menu &amp; Layanan Kami</h2>
+            <div class="menu-grid" id="menu-grid">
+                <div class="card">
+                    <img src="assets/menus/01KZTB1KV2HD5C5TPBA56FQHEN.jpg" alt="Nasi Goreng Autaste" class="menu-img">
+                    <h3 class="card-title">Nasi Goreng Autaste</h3>
+                    <p class="card-desc">Nasi goreng spesial dengan bumbu rahasia khas Autaste, dilengkapi ayam goreng renyah, telur mata sapi, dan kerupuk.</p>
+                    <span class="menu-price">Rp 35.000</span>
+                </div>
+                <div class="card">
+                    <img src="assets/menus/01KZTB7EE01P4GCB897TP7NT60.jpg" alt="Mie Ayam Premium" class="menu-img">
+                    <h3 class="card-title">Mie Ayam Premium</h3>
+                    <p class="card-desc">Mie Ayam berkuah gurih dengan topping ayam kampung pilihan, pangsit goreng, dan sayuran segar.</p>
+                    <span class="menu-price">Rp 30.000</span>
+                </div>
+                <div class="card">
+                    <img src="assets/menus/01KZTB86T3NKEW19RSKYXTWAJF.jpg" alt="Sate Sapi Madura" class="menu-img">
+                    <h3 class="card-title">Sate Sapi Madura</h3>
+                    <p class="card-desc">Sate sapi empuk dengan bumbu kacang khas Madura, disajikan dengan lontong dan acar segar.</p>
+                    <span class="menu-price">Rp 45.000</span>
+                </div>
+                <div class="card">
+                    <img src="assets/menus/01KZTB9D1DDH20MEWNZPRTPGCR.webp" alt="Ayam Bakar Madu" class="menu-img">
+                    <h3 class="card-title">Ayam Bakar Madu</h3>
+                    <p class="card-desc">Ayam kampung dibakar dengan lumuran madu dan rempah pilihan, disajikan dengan sambal matah dan nasi hangat.</p>
+                    <span class="menu-price">Rp 42.000</span>
+                </div>
+                <div class="card">
+                    <img src="assets/menus/01KZTBCS5932QTDQ65277DQGEC.webp" alt="Es Autaste Special" class="menu-img">
+                    <h3 class="card-title">Es Autaste Special</h3>
+                    <p class="card-desc">Minuman segar perpaduan es kelapa muda, nata de coco, dan sirup gula aren asli.</p>
+                    <span class="menu-price">Rp 22.000</span>
+                </div>
+                <div class="card">
+                    <img src="assets/menus/01KZTBEPZ6XQQRDPV74QT4H2JM.jpg" alt="Pekat Catering" class="menu-img">
+                    <h3 class="card-title">Pekat Catering</h3>
+                    <p class="card-desc">Paket catering untuk acara spesial Anda: arisan, meeting kantor, ulang tahun, dan berbagai acara lainnya.</p>
+                    <span class="menu-price">Rp 30.000</span>
+                </div>
+                <div class="card">
+                    <img src="assets/menus/01KZTBPB5JYPGFRK01H5AMS7XA.png" alt="Kopi Panas Autaste" class="menu-img">
+                    <h3 class="card-title">Kopi Panas Autaste</h3>
+                    <p class="card-desc">Kopi panas yang menghangatkan tersedia untuk anda, dengan perpaduan susu dan kopi yang pas</p>
+                    <span class="menu-price">Rp 20.000</span>
+                </div>
+                <div class="card">
+                    <img src="assets/menus/01KZTCBTXHJ520C7W6YV2DNG7B.png" alt="Autaste's Choco Cookie" class="menu-img">
+                    <h3 class="card-title">Autaste's Choco Cookie</h3>
+                    <p class="card-desc">Cemilan kue yang enak dan manis yang dipadu dengan remahan coklat</p>
+                    <span class="menu-price">Rp 5.000</span>
+                </div>
+                <div class="card">
+                    <img src="assets/menus/01KZTCP2PWZZBBX579TMW2KHQ2.png" alt="Es Jeruk Special" class="menu-img">
+                    <h3 class="card-title">Es Jeruk Special</h3>
+                    <p class="card-desc">Nikmati kesegaran alami es jeruk asli yang dingin, manis, dan kaya vitamin C&mdash;pilihan paling pas untuk melepas dahaga dan membangkitkan semangatmu seharian!</p>
+                    <span class="menu-price">Rp 20.000</span>
+                </div>
+                <div class="card">
+                    <img src="assets/menus/01M98F5ZPMEEFYNDV8CV7JEG8Z.jpg" alt="Kue Lezat Khas Jakarta" class="menu-img">
+                    <h3 class="card-title">Kue Lezat Khas Jakarta</h3>
+                    <p class="card-desc">Kue Khas Jakarta merupakan makanan yang telah diturunkan turun temurun oleh leluhur founder kami, kue ini menciptakan paduan rasa tradisional dengan kekinian</p>
+                    <span class="menu-price">Rp 50.000</span>
+                </div>
+            </div>
+            <div class="pagination-container" id="menu-pagination" aria-label="Pagination Navigation"></div>
+        </div>
+    </section>
+
+    <section id="keunggulan" class="section keunggulan">
+        <div class="container">
+            <p class="section-label center">Mengapa Memilih Kami</p>
+            <h2 class="section-title center">Keunggulan Autaste</h2>
+            <div class="keunggulan-grid">
+                <div class="keunggulan-card">
+                    <div class="keunggulan-number">01</div>
+                    <h3 class="keunggulan-title">Bahan Baku Premium</h3>
+                    <p class="keunggulan-desc">Kami hanya menggunakan bahan baku segar dan berkualitas tinggi dari supplier terpercaya. Tanpa pengawet buatan dalam setiap hidangan.</p>
+                </div>
+                <div class="keunggulan-card">
+                    <div class="keunggulan-number">02</div>
+                    <h3 class="keunggulan-title">Resep Autentik Turun-Temurun</h3>
+                    <p class="keunggulan-desc">Setiap resep diracik berdasarkan resep tradisional yang diwariskan turun-temurun, menghadirkan rasa otentik yang sulit ditemukan di tempat lain.</p>
+                </div>
+                <div class="keunggulan-card">
+                    <div class="keunggulan-number">03</div>
+                    <h3 class="keunggulan-title">Harga Terjangkau</h3>
+                    <p class="keunggulan-desc">Makanan enak tidak harus mahal. Nikmati cita rasa premium dengan harga bersahabat untuk semua kalangan.</p>
+                </div>
+                <div class="keunggulan-card">
+                    <div class="keunggulan-number">04</div>
+                    <h3 class="keunggulan-title">Layanan Pesan Antar</h3>
+                    <p class="keunggulan-desc">Pesan dari mana saja, kapan saja. Kami melayani pesan antar dengan pengemasan rapi dan menjaga kualitas makanan tetap prima.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimoni" class="section bg-cream">
+        <div class="container">
+            <p class="section-label center">Kata Mereka</p>
+            <h2 class="section-title center">Testimoni Pelanggan</h2>
+            <div class="testimoni-grid">
+                <div class="card">
+                    <div class="testimoni-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimoni-text">"Nasi goreng Autaste benar-benar beda dari yang lain! Bumbunya nendang, porsi mantap. Sudah jadi langganan keluarga kami."</p>
+                    <div class="testimoni-author">
+                        <div class="testimoni-avatar">R</div>
+                        <div>
+                            <p class="testimoni-name">Rina Wijaya</p>
+                            <p class="testimoni-role">Pelanggan Setia</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="testimoni-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimoni-text">"Pesan paket catering untuk gathering kantor. Semua rekan kerja puas banget! Rasanya enak, porsi pas, harganya reasonable."</p>
+                    <div class="testimoni-author">
+                        <div class="testimoni-avatar">A</div>
+                        <div>
+                            <p class="testimoni-name">Ahmad Fauzi</p>
+                            <p class="testimoni-role">Corporate Client</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="testimoni-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimoni-text">"Es Autaste Special-nya segar banget! Cocok buat cuaca panas. Selalu pesen kalau mampir. Highly recommended!"</p>
+                    <div class="testimoni-author">
+                        <div class="testimoni-avatar">D</div>
+                        <div>
+                            <p class="testimoni-name">Dewi Lestari</p>
+                            <p class="testimoni-role">Food Blogger</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta">
+        <div class="container">
+            <div class="cta-box">
+                <h2 class="cta-title">Pesan Sekarang &amp; Rasakan Kelezatannya!</h2>
+                <p class="cta-desc">Pesan makanan favorit Anda sekarang juga melalui WhatsApp dan nikmati sensasi rasa autentik dari Autaste.</p>
+                <a href="https://wa.me/6281234567890?text=Halo%20Autaste%2C%20saya%20ingin%20pesan%20makanan" class="btn-cta" target="_blank" rel="noopener noreferrer">Pesan via WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section bg-cream">
+        <div class="container">
+            <p class="section-label center">Pertanyaan Umum</p>
+            <h2 class="section-title center">FAQ</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Berapa lama waktu pengantaran pesanan?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Waktu pengantaran kami berkisar 30-60 menit tergantung jarak dan kondisi lalu lintas. Untuk area dalam kota, biasanya 30-45 menit.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Apakah Autaste melayani pesanan untuk acara besar?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tentu! Kami menyediakan layanan catering untuk berbagai acara. Silakan hubungi kami minimal 2 hari sebelum acara untuk pemesanan dalam jumlah besar.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Apakah ada opsi vegetarian atau vegan?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ya, kami menyediakan beberapa menu yang bisa disesuaikan untuk vegetarian. Silakan tanyakan opsi yang tersedia saat pemesanan via WhatsApp.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Bagaimana cara memesan makanan dari Autaste?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Cukup kirim pesan via WhatsApp dengan nama, menu yang dipesan, jumlah, dan alamat pengantaran. Tim kami akan segera memproses pesanan Anda.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Metode pembayaran apa yang diterima?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Kami menerima tunai, transfer bank (BCA, Mandiri, BRI), e-wallet (GoPay, OVO, Dana, ShopeePay), serta kartu kredit/debit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <img src="assets/logo.png" alt="Autaste Logo" class="logo-img">
+                        <span class="logo-text">Autaste</span>
+                    </div>
+                    <p class="footer-tagline">Authentic Taste &mdash; Rasa Autentik yang Menggugah Selera.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-heading">Navigasi</h4>
+                    <a href="#hero">Beranda</a>
+                    <a href="#sejarah">Sejarah</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#keunggulan">Keunggulan</a>
+                    <a href="#testimoni">Testimoni</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-heading">Kontak</h4>
+                    <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">WhatsApp: 0812-3456-7890</a>
+                    <a href="mailto:info@autaste.com">info@autaste.com</a>
+                    <p class="footer-address">Jl. Kuliner No. 123, Jakarta Selatan</p>
+                    <p class="footer-hours">Jam Buka: 10.00 - 22.00 WIB</p>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-heading">Ikuti Kami</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">TikTok</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Autaste. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
